@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>an.nomaly</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>an.nomaly</h1>
+    <p>Creativity remixed. Thoughts unfiltered.</p>
+  </header>
+
+  <nav>
+    <button onclick="navigate('mind')">Mind Unfiltered</button>
+    <button onclick="navigate('canvas')">Canvas Mode</button>
+    <button onclick="navigate('remix')">Remix Corner</button>
+  </nav>
+
+  <main id="content">
+    <section id="mind" class="page active">
+      <h2>📝 Mind Unfiltered</h2>
+      <textarea placeholder="Write your thoughts, poetry, dreams..."></textarea>
+    </section>
+
+    <section id="canvas" class="page">
+      <h2>🎨 Canvas Mode</h2>
+      <input type="file" accept="image/*" />
+      <div class="gallery"></div>
+    </section>
+
+    <section id="remix" class="page">
+      <h2>🔁 Remix Corner</h2>
+      <p>Drop prompts. Remix art. Build the circle.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
